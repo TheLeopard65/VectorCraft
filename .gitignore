@@ -1,0 +1,7 @@
+__pycache__/
+test-vent/
+test/
+.venv/
+venv/
+.VENV/
+VENV/

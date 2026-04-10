@@ -1,0 +1,5 @@
+# Author: Theleopard65
+# Python Version: >= 3.8
+
+pyfiglet>=0.8.post1
+rich>=13.0.0
