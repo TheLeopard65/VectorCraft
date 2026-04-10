@@ -41,7 +41,7 @@ pip install -r requirements.txt
 ## Installation
 
 ```bash
-git clone https://github.com/Theleopard65/VectorCraft.git
+git clone https://github.com/TheLeopard65/VectorCraft.git
 cd VectorCraft
 pip install -r requirements.txt
 ```
